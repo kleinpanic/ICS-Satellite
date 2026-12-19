@@ -1,5 +1,27 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+- Emit valid YAML from add-location for any name
+- Emit REFRESH-INTERVAL with VALUE=DURATION
+- Skip stored requests whose bundle was removed from config
+- Prevent GITHUB_OUTPUT injection from issue payload
+
+## 1.12.2 - 2026-02-03
+
+### Fixed
+- Run issueops only on location-request label
+
+## 1.12.1 - 2026-02-03
+
+### Changed
+- Clarify issueops deploy catch-up
+
+### Fixed
+- Gate issueops runs and coalesce pages dispatch
+- IssueOps triggers page deploy via workflow_dispatch
+
 ## 1.12.0 - 2026-02-03
 
 ### Changed
