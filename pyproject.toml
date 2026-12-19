@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools==84.1.0", "wheel==0.46.2"]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -19,21 +19,21 @@ classifiers = [
   "License :: OSI Approved :: MIT License",
 ]
 dependencies = [
-  "skyfield==1.54",
-  "sgp4==2.25",
-  "icalendar==6.3.2",
-  "PyYAML==6.0.3",
-  "requests==2.33.1",
-  "pydantic==2.12.5",
+  "skyfield==1.55",
+  "sgp4==2.27",
+  "icalendar==7.3.3",
+  "PyYAML==6.0.5",
+  "requests==2.34.2",
+  "pydantic==2.14.4",
 ]
 
 [project.optional-dependencies]
 dev = [
-  "pytest==9.0.3",
-  "ruff==0.14.14",
-  "mypy==1.19.1",
-  "types-PyYAML==6.0.12.20241230",
-  "types-requests==2.32.4.20250913",
+  "pytest==9.2.0",
+  "ruff==0.17.7",
+  "mypy==2.4.1",
+  "types-PyYAML==6.0.12.20261215",
+  "types-requests==2.33.0.20261030",
 ]
 
 [project.scripts]
